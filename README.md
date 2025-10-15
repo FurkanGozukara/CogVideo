@@ -1,3 +1,18 @@
+
+# Made for SECourses Premium Subscribers : https://www.patreon.com/posts/112848192
+
+## Download 1-click Installers for Windows, RunPod and Massed Compute from here : https://www.patreon.com/posts/112848192
+
+## Full tutorial video  : https://youtu.be/5UCkMzP2VLE
+
+### The automatic Installer supports all GPUs starting from RTX 1000 series to RTX 5000 series or cloud GPUs all automatically
+
+### Automatic installer installs with CUDA 12.9 and Torch 2.8
+
+<img width="3840" height="4211" alt="screencapture-127-0-0-1-7860-2025-10-15-17_31_12" src="https://github.com/user-attachments/assets/3c2a5696-2121-49c7-927d-169e842c8e5d" />
+
+<img width="2000" height="899" alt="dgfdgfd" src="https://github.com/user-attachments/assets/5762b100-b3a8-4f00-8908-52b5aa6a5a32" />
+
 # CogVideo & CogVideoX
 
 [中文阅读](./README_zh.md)
