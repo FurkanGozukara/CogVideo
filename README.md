@@ -1,3 +1,73 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# CogVideoX 1.5 5B Image to Video: Installer and Tutorial
+
+**Turn one image into a 5 or 10 second video on your own GPU with CogVideoX1.5-5B-I2V, installed on Windows, RunPod or Massed Compute.**
+
+<a href="https://www.patreon.com/posts/112848192"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="CogVideoX1.5-5B-I2V Image to Video: 1-Click Windows &amp; Cloud Installers"></a>
+<a href="https://furkangozukara.com/apps/cogvideox1-5-5b-i2v-image-to-video-1-click-windows-cloud-installers/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=5UCkMzP2VLE"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[CogVideoX1.5-5B-I2V Image to Video: 1-Click Windows & Cloud Installers](https://www.patreon.com/posts/112848192)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [zai-org/CogVideo](https://github.com/zai-org/CogVideo)
+
+CogVideoX is the video model family by Zhipu AI and Tsinghua University. This fork is the code that the SECourses CogVideoX app installs for the image to video model CogVideoX1.5-5B-I2V.
+
+The app makes videos at 16 frames per second, and 1280x720 with 81 frames needs about 18 GB of VRAM. Newer models have passed it since then, so SECourses now recommends Wan 2.2 and later models through SwarmUI for new projects.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=5UCkMzP2VLE"><img src="https://img.youtube.com/vi/5UCkMzP2VLE/maxresdefault.jpg" width="100%" alt="Best Open Source Image to Video Generator CogVideoX1.5-5B-I2V Step by Step Windows &amp; Cloud Tutorial"></a><br><a href="https://www.youtube.com/watch?v=5UCkMzP2VLE"><b>Best Open Source Image to Video Generator CogVideoX1.5-5B-I2V Step by Step Windows &amp; Cloud Tutorial</b></a><br><a href="https://furkangozukara.com/videos/best-open-source-image-to-video-generator-cogvideox1-5-5b-i2v-step-by/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [CogVideoX1.5-5B-I2V Image to Video: 1-Click Windows & Cloud Installers](https://furkangozukara.com/apps/cogvideox1-5-5b-i2v-image-to-video-1-click-windows-cloud-installers/): CogVideoX1.5-5B-I2V app turns an image into 5 or 10 second videos at 16 FPS; 1280x720 with 81 frames needs about 18 GB VRAM.
+- [Best Local AI Video Model 2026: MiniMax H3 vs LTX-2.5 vs Wan 2.2](https://furkangozukara.com/guides/best-local-ai-video-model-minimax-h3-ltx-2-5-wan-2-2/): One photo, one prompt, three models on our RTX 5090: MiniMax H3, LTX-2.5 and Wan 2.2 times, VRAM and frames, picks by VRAM, free ComfyUI and SwarmUI setup.
+- [Wan 2.2 Local Video Generation Requirements and Setup Guide](https://furkangozukara.com/guides/wan-2-2-local-video-generation-guide/): Wan 2.2 local video generation requirements explained, with VRAM per model, supported GPUs, Windows software and the fastest 1-click SwarmUI and Wan2GP setups.
+- [AI Video Generation and Animation Apps](https://furkangozukara.com/topics/ai-video/): Local and cloud AI video: Wan, FramePack, LTX, Ovi, CogVideoX, MiniMax H3, Henge video studio, talking avatars and lip sync, with 1-click installers and tutorials.
+
+## 🧩 Related SECourses apps and posts
+
+- **[CogVideoX1.5-5B-I2V Image to Video: Low VRAM Test With MMAudio Sound](https://www.patreon.com/posts/118632996)**: CogVideoX1.5-5B-I2V is a decent open source image-to-video model optimized for low VRAM; native resolution is 1360px with up to 10 seconds and 161 frames. ([guide](https://furkangozukara.com/apps/cogvideox1-5-5b-i2v-image-to-video-low-vram-test-with-mmaudio-sound/))
+- **[SwarmUI Auto Installer & Ultimate Image and Video Model Downloader](https://www.patreon.com/posts/114517862)**: SwarmUI auto installer with extensions plus a unified AI models downloader for SwarmUI, ComfyUI, Automatic1111 and Forge, with 105 ready SwarmUI presets. ([guide](https://furkangozukara.com/apps/swarmui-auto-installer-ultimate-image-and-video-model-downloader/))
+- **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**: ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models. ([guide](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/))
+
+## ❓ Questions and answers
+
+**How do I install CogVideoX on Windows?**
+
+Use the 1-click installer from the [CogVideoX post on Patreon](https://www.patreon.com/posts/112848192). It also has scripts for RunPod and Massed Compute.
+
+**How much VRAM does CogVideoX1.5-5B-I2V need?**
+
+In the SECourses tests, 512x288 with 41 frames used about 7.7 GB and 1280x720 with 81 frames about 18 GB.
+
+**Is there a better local video model now?**
+
+Yes. The [SwarmUI installer and model downloader](https://www.patreon.com/posts/114517862) sets up newer video models.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 
 # Made for SECourses Premium Subscribers : https://www.patreon.com/posts/112848192
 
